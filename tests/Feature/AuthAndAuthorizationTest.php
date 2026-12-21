@@ -199,7 +199,7 @@ test('students are shared across authenticated users', function () {
         'phone' => '1234567890',
     ]);
 
-    $this->actingAs($userA)->get(route('students.index'))->assertOk()->assertSee('Shared Student');
+    $this->actingAs($userA)->getJson(route('students.data'))->assertOk()->assertSee('Shared Student');
     $this->actingAs($userB)->get(route('students.show', $student))->assertOk()->assertSee('Shared Student');
 });
 

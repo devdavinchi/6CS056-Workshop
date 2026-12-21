@@ -90,6 +90,7 @@ td {
 .form-group input[type="text"],
 .form-group input[type="email"],
 .form-group input[type="password"],
+.form-group input[type="search"],
 .form-group input[type="date"],
 .form-group input[type="number"],
 .form-group select,
@@ -109,4 +110,16 @@ td {
 }
 .inline-form {
     display: inline;
+}
+
+.pagination-controls {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 16px;
+}
+
+.pagination-controls button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
 }
